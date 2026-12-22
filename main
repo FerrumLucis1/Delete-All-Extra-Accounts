@@ -8,9 +8,7 @@
 $ProfilesToKeep = @(
     "Default",
     "Public",
-    "Tech",
-    "localadmin",
-    "techadmin"
+    "LocalAdmin" #Use your own Admin accounts
 )
 # ------------------------------------------------------------
 
