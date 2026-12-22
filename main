@@ -1,5 +1,4 @@
 # ============================================================
-# Remove-UserProfiles.ps1
 # Deletes all local user profiles NOT in the whitelist below.
 # Intended for deployment via Action1 or similar RMM tools.
 # ============================================================
